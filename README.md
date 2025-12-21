@@ -27,7 +27,7 @@ Here are the methods to set it up for yourself.
 
 Remote deployment will require you to specify some mandatory environmental variables,
 
-- NAME: Name of the receiver.
+- NAME: rubaiya 
 - PIC: Url of the pic to be loaded in the card. If don't have the image hosted somewhere, you may publish a [telegra.ph article](https://telegra.ph) with your image and copy the image address from there.
 
 To know more about the environment variables, check [References](#references).
@@ -61,7 +61,7 @@ npm install
 5. Execute the following commands in order.
 
 ```sh
- npm run init-index-local
+Happy birthday to my dream queen, today is as special for me as it is for you! I hope every moment of your life is filled with laughter, joy and success. Lots of love and best wishes to you, my dear. 
  npm run build:parcel
 
 ```
